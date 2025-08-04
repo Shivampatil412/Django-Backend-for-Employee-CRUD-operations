@@ -1,0 +1,38 @@
+# Python Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django Migrations
+**/migrations/
+!*/migrations/__init__.py
+
+# Environment
+myenv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+*.code-workspace
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+#
+
+# Logs
+*.log
+
+# Python Packages
+*.egg-info/
+dist/
+build/
+
+
+
+# Secrets
+*.env
+ 
